@@ -1,0 +1,3 @@
+'''Welcome to the Event Recreations API wiki!'''
+
+Learn how to use our API to get server statuses, player counts, and more.
